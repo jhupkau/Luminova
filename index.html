@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hello World Cat</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-labelledby="page-title">
+      <section class="hero">
+        <p class="eyebrow">Hello world app</p>
+        <h1 id="page-title">Hello, world!</h1>
+        <p class="intro">
+          Click the welcome button and a friendly cat will wave hello.
+        </p>
+
+        <button id="welcome-button" class="welcome-button" type="button">
+          Welcome
+        </button>
+      </section>
+
+      <section
+        id="cat-card"
+        class="cat-card"
+        aria-live="polite"
+        aria-hidden="true"
+      >
+        <div class="cat" role="img" aria-label="A smiling cat waving hello">
+          <span class="cat-face">🐱</span>
+          <span class="cat-paw" aria-hidden="true">🐾</span>
+        </div>
+        <h2>Hello from your waving cat!</h2>
+        <p>Thanks for clicking Welcome.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
